@@ -1,1 +1,1 @@
-{"functions":{"api/mcp.js":{"includeFiles":["capabilities.json","runtime.config.json"]}},"rewrites":[{"destination":"/api/mcp","source":"/mcp"}]}
+{"functions":{"api/mcp.js":{"includeFiles":"{capabilities.json,runtime.config.json}"}},"rewrites":[{"destination":"/api/mcp","source":"/mcp"}]}
